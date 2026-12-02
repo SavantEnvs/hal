@@ -1,0 +1,9 @@
+project: savantenvs/hal
+target: verilog_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/verilog_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_verilog_parser
+    libfuzzer: true
+    timeout: 10

@@ -1,0 +1,9 @@
+project: savantenvs/hal
+target: hal_deserializer
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/hal_deserializer/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_hal_deserializer
+    libfuzzer: true
+    timeout: 10

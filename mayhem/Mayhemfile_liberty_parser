@@ -1,0 +1,9 @@
+project: savantenvs/hal
+target: liberty_parser
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/liberty_parser/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_liberty_parser
+    libfuzzer: true
+    timeout: 10

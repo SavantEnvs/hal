@@ -1,0 +1,9 @@
+project: savantenvs/hal
+target: boolean_function
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/boolean_function/testsuite
+cmds:
+  - cmd: /mayhem/mayhem/out/fuzz_boolean_function
+    libfuzzer: true
+    timeout: 10
